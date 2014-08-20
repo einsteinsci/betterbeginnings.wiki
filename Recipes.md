@@ -7,9 +7,6 @@
 ## Gold
 
 ## Diamond
-**Knife**
-
-![Diamond Knife](http://i.imgur.com/SmuIYq9.png)
 
 **Axe**
 
