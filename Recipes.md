@@ -8,22 +8,17 @@
 
 ## Diamond
 
-**Axe**
-
+**Axe**  
 ![Diamond Axe](http://i.imgur.com/t3vsqub.png)
 
-**Hoe**
-
+**Hoe**  
 ![Diamond Hoe](http://i.imgur.com/XJTdpUK.png)
 
-**Pickaxe**
-
+**Pickaxe**  
 ![Diamond Pickaxe](http://i.imgur.com/85Anyti.png)
 
-**Shovel**
-
+**Shovel**  
 ![Diamond Shovel](http://i.imgur.com/kMa6bBC.png)
 
-**Sword**
-
+**Sword**  
 ![Diamond Sword](http://i.imgur.com/Ve7ulRS.png)
