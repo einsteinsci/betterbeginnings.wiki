@@ -1,5 +1,5 @@
 #### Basics
-* Home
+* [Home](https://github.com/einsteinsci/betterbeginnings/wiki)
 * Getting Started
 * Block Breaking
 * Other Changes
