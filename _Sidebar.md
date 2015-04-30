@@ -1,6 +1,6 @@
 #### Basics
 * [Home](https://github.com/einsteinsci/betterbeginnings/wiki)
-* Getting Started
+* [Getting Started](https://github.com/einsteinsci/betterbeginnings/wiki/Getting-Started)
 * Block Breaking
 * Other Changes
 
