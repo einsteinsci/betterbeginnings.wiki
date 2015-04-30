@@ -13,7 +13,7 @@
 * Ender Smelter
 
 #### Tools
-* Knives
+* [Knives](https://github.com/einsteinsci/betterbeginnings/wiki/Knives)
 * Hammer
 * Bone Pickaxe
 * Flint Hatchet
