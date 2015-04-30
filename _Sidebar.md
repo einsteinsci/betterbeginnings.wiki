@@ -1,4 +1,5 @@
 #### Basics
+* Home
 * Getting Started
 * Block Breaking
 * Other Changes
