@@ -19,7 +19,7 @@
 * Flint Hatchet
 
 #### Magic
-* Infusion Repair
+* [Infusion Repair](https://github.com/einsteinsci/betterbeginnings/wiki/Infusion-Repair)
 
 #### Technical
 * Config
