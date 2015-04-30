@@ -1,15 +1,18 @@
-### Basics
+#### Basics
 * Getting Started
 * Block Breaking
 * Other Changes
-### Furnaces
+
+#### Furnaces
 * Kiln
 * Brick Oven
 * Smelter
 * Obsidian Kiln
 * Nether Brick Oven
 * Ender Smelter
-### Magic
+
+#### Magic
 * Infusion Repair
-### Technical
+
+#### Technical
 * Config
