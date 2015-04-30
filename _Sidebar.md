@@ -4,7 +4,7 @@
 * Block Breaking
 * Other Changes
 
-#### Furnaces
+#### [Furnaces](https://github.com/einsteinsci/betterbeginnings/wiki/Furnaces)
 * Kiln
 * Brick Oven
 * Smelter
