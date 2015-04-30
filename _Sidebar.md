@@ -11,6 +11,12 @@
 * Nether Brick Oven
 * Ender Smelter
 
+#### Tools
+* Knives
+* Hammer
+* Bone Pickaxe
+* Flint Hatchet
+
 #### Magic
 * Infusion Repair
 
