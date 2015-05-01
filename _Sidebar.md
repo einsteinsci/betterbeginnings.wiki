@@ -14,7 +14,7 @@
 
 #### Tools
 * [Knives](https://github.com/einsteinsci/betterbeginnings/wiki/Knives)
-* Hammer
+* [Hammer](https://github.com/einsteinsci/betterbeginnings/wiki/Hammer)
 * Bone Pickaxe
 * Flint Hatchet
 
