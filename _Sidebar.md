@@ -1,7 +1,7 @@
 #### Basics
 * [Home](https://github.com/einsteinsci/betterbeginnings/wiki)
 * [Getting Started](https://github.com/einsteinsci/betterbeginnings/wiki/Getting-Started)
-* Block Breaking
+* [Block Breaking](https://github.com/einsteinsci/betterbeginnings/wiki/Breaking-Blocks)
 * Other Changes
 
 #### [Furnaces](https://github.com/einsteinsci/betterbeginnings/wiki/Furnaces)
