@@ -12,12 +12,27 @@
 * [[Obsidian Kiln]]
 * [[Nether Brick Oven|Nether-Brick-Oven]]
 * [[Ender Smelter|Ender-Smelter]]
+* [[Campfire]]
 
 #### Tools
 * [[Knives]]
 * [[Hammer|Rock-Hammer]]
 * [[Bone Pickaxe]]
 * [[Flint Hatchet]]
+
+#### Items
+* [[Bone Shard]]
+* [[Charred Meat]]
+* [[Cloth]]
+* [[Fire Bow]]
+* [[Iron Nugget]]
+* [[Leather Strip]]
+* [[Marshmallow]]
+* [[Roasting Stick]]
+* [[Pan]]
+* [[Spit]] (not that kind)
+* [[Thread]]
+* [[Twine]]
 
 #### Magic
 * [[Infusion Repair]]
