@@ -9,3 +9,6 @@ You can use the [Infusion Scroll](https://github.com/einsteinsci/betterbeginning
 
 ##Usage (1.7.10)
 Place the Infusion Repair Station in a convenient location and right-click it to open the interface. Place the item to be repaired in the center slot and the required ingredients will appear for you to fill in. Clicking the output slot will complete the infusion process.
+
+##Recipe
+![](http://i.imgur.com/PdDYvH9.png)
