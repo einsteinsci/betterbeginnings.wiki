@@ -5,7 +5,7 @@
 * Other Changes
 
 #### [Furnaces](https://github.com/einsteinsci/betterbeginnings/wiki/Furnaces)
-* Kiln
+* [Kiln](https://github.com/einsteinsci/betterbeginnings/wiki/Kiln)
 * Brick Oven
 * Smelter
 * Obsidian Kiln
