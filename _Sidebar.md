@@ -3,6 +3,7 @@
 * [[Getting Started]]
 * [[Block Breaking]]
 * [[Other Changes]]
+* [[Advanced Crafting]]
 
 #### [[Furnaces]]
 * [[Kiln]]
