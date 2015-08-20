@@ -8,7 +8,7 @@
 * [[Kiln]]
 * [[Brick Oven|Brick-Oven]]
 * [[Smelter]]
-* [[Obsidian Kiln|Obsidian-Kiln]]
+* [[Obsidian Kiln]]
 * [[Nether Brick Oven|Nether-Brick-Oven]]
 * [[Ender Smelter|Ender-Smelter]]
 
