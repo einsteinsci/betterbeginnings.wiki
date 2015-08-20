@@ -20,6 +20,7 @@
 
 #### Magic
 * [Infusion Repair](https://github.com/einsteinsci/betterbeginnings/wiki/Infusion-Repair)
+* [Infusion Scroll](https://github.com/einsteinsci/betterbeginnings/wiki/Infusion-Scroll-(1.8))
 
 #### Technical
 * Config
