@@ -5,3 +5,6 @@ The brick oven is a type of furnace designed for cooking food, and is usually th
 ![](http://i.imgur.com/IVgrgX0.png)
 
 *Food damage is not an actual mechanic, just an explanation.
+
+##Notes
+- Three wheat makes two bread in the brick oven, to compensate for the lack of saturation and hunger filled. This is not a bug.
