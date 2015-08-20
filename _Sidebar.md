@@ -8,7 +8,7 @@
 * [Kiln](https://github.com/einsteinsci/betterbeginnings/wiki/Kiln)
 * Brick Oven
 * Smelter
-* Obsidian Kiln
+* [[Obsidian Kiln|Obsidian-Kiln]]
 * Nether Brick Oven
 * Ender Smelter
 
