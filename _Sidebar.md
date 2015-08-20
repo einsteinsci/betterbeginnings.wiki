@@ -2,8 +2,8 @@
 * [Home](https://github.com/einsteinsci/betterbeginnings/wiki)
 * [[Getting Started]]
 * [[Block Breaking]]
-* [[Other Changes]]
 * [[Advanced Crafting]]
+* [[Other Changes]]
 
 #### [[Furnaces]]
 * [[Kiln]]
@@ -16,8 +16,8 @@
 #### Tools
 * [[Knives]]
 * [[Hammer|Rock-Hammer]]
-* [[Bone Pickaxe|Bone-Pickaxe]]
-* [[Flint Hatchet|Flint-Hatchet]]
+* [[Bone Pickaxe]]
+* [[Flint Hatchet]]
 
 #### Magic
 * [[Infusion Repair]]
