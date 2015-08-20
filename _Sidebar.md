@@ -1,12 +1,12 @@
 #### Basics
 * [Home](https://github.com/einsteinsci/betterbeginnings/wiki)
-* [[Getting Started|Getting-Started]]
-* [[Block Breaking|Breaking-Blocks]]
-* [[Other Changes|Other-Changes]]
+* [[Getting Started]]
+* [[Block Breaking]]
+* [[Other Changes]]
 
 #### [[Furnaces]]
 * [[Kiln]]
-* [[Brick Oven|Brick-Oven]]
+* [[Brick Oven]]
 * [[Smelter]]
 * [[Obsidian Kiln]]
 * [[Nether Brick Oven|Nether-Brick-Oven]]
@@ -19,7 +19,7 @@
 * [[Flint Hatchet|Flint-Hatchet]]
 
 #### Magic
-* [[Infusion Repair|Infusion-Repair]]
+* [[Infusion Repair]]
 * [[Infusion Scroll|Infusion-Scroll-(1.8)]]
 
 #### Technical
