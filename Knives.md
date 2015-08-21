@@ -1,4 +1,3 @@
-##Knives
 Knives are an essential part of BetterBeginnings; they are used for many of the early game crafting recipes. They are also able to collect tall grass, ferns, and dead bushes. 
 
 ##Functionality
