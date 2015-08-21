@@ -1,4 +1,3 @@
-#Block Breaking
 One of the most notable features of BetterBeginnings is the hardcore block breaking mechanic. Most blocks cannot be broken without the correct tool, reappearing as if it were never broken in the first place. This also occurs when the tool is not powerful enough to break the block (e.g., breaking gold ore with a stone pickaxe). Blocks that are broken quickly with a shovel follow the vanilla block breaking mechanic.
 
 ##Stuck?
