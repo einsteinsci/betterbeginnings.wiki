@@ -6,11 +6,9 @@ Thread, [[twine]], and vanilla string are all registered to the Forge ore dictio
 ##Vanilla String
 Vanilla string is still craftable in BetterBeginnings, but out of wool. Crafting any kind of wool with a knife will result in four string.
 
-##Recipe
-Thread:
-
+##Recipes
+####Thread
 ![](http://i.imgur.com/2Eq2Ajk.png)
 
-String:
-
+####String
 ![](http://i.imgur.com/yfeh6N6.png)
