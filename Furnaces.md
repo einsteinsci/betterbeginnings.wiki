@@ -1,4 +1,4 @@
-**Furnaces** in BetterBeginnings have been changed drastically. While in vanilla Minecraft you can use the same block to cook meats, bake clay, and smelt ores, BetterBeginnings does not allow for that. Instead, these operations are split into three categories: Kilns, Brick Ovens, and Smelters. Currently each type of furnaces has two tiers.
+Furnaces in BetterBeginnings are very different than in vanilla. While in vanilla Minecraft you can use the same block to cook meats, bake clay, and smelt ores, BetterBeginnings does not allow for that. Instead, these operations are split into three categories: Kilns, Brick Ovens, and Smelters. Currently each type of furnaces has two tiers.
 
 ##Kilns
 Kilns bake things like clay and sand. In the 1.0 update kilns will be used as the "catch-all" location for recipes that don't fit the other types of furnaces. Meat cooked in a kiln will be charred to a crisp, but no longer can give food poisoning. Obsidian Kilns simply process items more quickly.
