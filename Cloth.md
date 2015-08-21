@@ -2,3 +2,6 @@ Cloth is a work-in-progress item craftable from thread, and currently has no use
 
 ##Recipe
 ![](http://i.imgur.com/tEWV7Tj.png)
+
+##WIP
+Cloth is currently a work in progress, and currently has no uses. However, significant changes to the recipe, usage, and nature of the item are likely to occur in upcoming versions.
