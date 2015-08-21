@@ -1,4 +1,3 @@
-#Advanced Crafting
 Advanced crafting is a very large part of the BetterBeginnings mod. When you put two crafting tables down next to each other, they form together to create a double workbench. This double workbench has four additional slots on the side to hold 'catalyst' ingredients. Most crafting recipes from vanilla now require additional catalyst ingredients, such as [[iron nuggets|Iron Nugget]] as rivets, leather strips to bind things, wool to pad armor, and redstone and blaze powder to harden diamonds. If you try to craft an item that requires advanced crafting on a regular workbench, a big red 'X' will appear over the arrow to indicate this.
 
 ##GUI
