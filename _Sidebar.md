@@ -30,7 +30,7 @@
 * [[Marshmallow]]
 * [[Roasting Stick]]
 * [[Pan]]
-* [[Spit]] (not that kind)
+* [[Rotisserie]]
 * [[Thread]]
 * [[Twine]]
 
