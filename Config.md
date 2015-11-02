@@ -1,5 +1,5 @@
 #Config options
-BetterBeginnings' config file is found in `[Minecraft Directory]\config\betterbeginnings.cfg`.
+BetterBeginnings' config file is found in `[MinecraftDirectory]\config\betterbeginnings.cfg`.
 
 ##General
 * `Always breakable`: This is a list of block names which BetterBeginnings should always be breakable regardless of tool used, with vanilla mechanics. Each item should be in this format: `ModID:BlockName`. Defaults to empty.
