@@ -36,6 +36,7 @@
 
 #### Magic
 * [[Infusion Repair]]
+* [[Enchantment Diffusion]]
 * [[Infusion Scroll|Infusion-Scroll-(1.8)]]
 
 #### Technical
