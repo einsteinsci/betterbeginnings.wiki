@@ -10,6 +10,9 @@ BetterBeginnings' config file is found in `[Minecraft Directory]\config\betterbe
 * `Module - Force Advance crafting`: This toggles whether to remove recipes for vanilla items. Turning this off does not remove [[advanced crafting]] recipes, merely making them pointless. Defaults to `true`.
 * `Module - Infusion Repair`: This toggles the crafting recipe for the [[Infusion Repair Station|Infusion-Repair]]. This forces players to use the vanilla anvil for repairing items. Defaults to `true`.
 
+##Infusion
+* `Health taken in diffusion` (1.8 only): This is the total amount of health taken, in half-hearts, at the end of the [[diffusion process|enchantment-diffusion]]. Defaults to `16` (8 hearts).
+
 ##Mob Drops
 * `All bones`: BetterBeginnings allows all mobs to drop bones when killed, not just skeletons. Ocelots and Chickens will drop [[bone shards|Bone Shard]] instead, due to their size. Note that the `More bones only works on peaceful` setting means that this only happens on peaceful. Setting this to false means that only skeletons will ever drop bones, even in peaceful mode. Defaults to `true`.
 * `Flaming animals drop charred meat`: In vanilla, when an animal is on fire when it dies, it drops the cooked form of its meat. This setting changes this to drop [[Charred Meat]] instead of cooked meat. Note that certain designs of automatic chicken farms will be invalidated by this setting. Defaults to `true`.
