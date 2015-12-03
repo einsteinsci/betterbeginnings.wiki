@@ -4,7 +4,7 @@ The campfire is a special early-game alternative to the kiln and brick oven. It 
 ![](http://i.imgur.com/ZTifRqX.png)
 
 ##Cooking
-The campfire can actually cook meat into its cooked form when provided with a [[pan|Pan]] or [[spit|spit]]. These items go in the left slot, but use up durability. The spit is easily made out of two [[roasting sticks|Roasting Stick]], but only has four uses before breaking. The pan needs iron to craft, but lasts 250 uses.
+The campfire can actually cook meat into its cooked form when provided with a [[pan|Pan]] or [[rotisserie|Rotisserie]]. These items go in the left slot, but use up durability. The spit is easily made out of two [[roasting sticks|Roasting Stick]], but only has four uses before breaking. The pan needs iron to craft, but lasts 250 uses.
 
 ##GUI
 ![](http://i.imgur.com/3eOVsGW.png)
