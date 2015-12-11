@@ -21,4 +21,4 @@ These knives last just as long as their pickaxe, shovel, and axe counterparts. T
 ##Diamond Knife
 This is the top-tier knife in BetterBeginnings, on par with diamond tools. As a diamond tool, it also requires redstone and blaze powder:
 
-![Diamond Knife Recipe](http://i.imgur.com/duCYy0e.png)
+![Diamond Knife Recipe](http://i.imgur.com/UgngT7e.png)
