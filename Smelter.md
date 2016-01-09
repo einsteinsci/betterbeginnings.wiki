@@ -10,7 +10,7 @@ A list of the boost levels of all the booster items is provided below:
 | Gravel | +0.0 | 0% |
 | Soul Sand | +0.3 | 30% |
 | Quartz | +1.0 | 100% |
-| Prismarine | +1.5 | 50% chance to triple, doubles otherwise |
+| Prismarine | +1.25 | 25% chance to triple, doubles otherwise |
 
 ##Fuel
 The smelter needs *charcoal* as fuel. Wood fuels and regular coal won't suffice; they're not quite refined enough. Unlike the regular kiln and brick oven, the smelter can also use blaze rods and lava as fuel.
