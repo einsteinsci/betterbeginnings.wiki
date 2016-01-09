@@ -4,6 +4,7 @@ The smelter is a type of furnace used to smelt ores into their respective produc
 Which item the player uses as a booster will affect how likely the smelter is to double ores. More expensive boosters will increase the chance and amount of the product received. The tier of smelter you use and the smelting recipe will affect this too. Smelting with gravel in the normal smelter will never increase the amount of product received; you will always get the normal amount from the input.
 
 A list of the boost levels of all the booster items is provided below:
+
 | Item | Boost Amount | Doubling Chance in Smelter |
 |:----:|:------------:|:--------------------------:|
 | Gravel | +0.0 | 0% |
