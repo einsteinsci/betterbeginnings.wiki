@@ -12,8 +12,12 @@ A list of the boost levels of all the booster items is provided below:
 | Quartz | +1.0 | 100% |
 | Prismarine | +1.25 | 25% chance to triple, doubles otherwise |
 
+Boosters are fully customizeable through JSON loading (1.8 only).
+
 ##Fuel
 The smelter needs *charcoal* as fuel. Wood fuels and regular coal won't suffice; they're not quite refined enough. Unlike the regular kiln and brick oven, the smelter can also use blaze rods and lava as fuel.
+
+There is a config option to allow regular coal to be used as fuel in a smelter in addition to charcoal (1.8 only).
 
 ###Gravel
 Gravel is normally fairly common in the world, but not necessarily common enough to fill the needs of a miner with several stacks of iron and gold ore. You can create gravel by breaking stone or cobblestone with a [[Rock Hammer]]. This can be a fairly time-consuming task, but so is mining.
