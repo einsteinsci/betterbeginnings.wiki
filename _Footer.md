@@ -1,1 +1,1 @@
-Copyright (C) 2015 einsteinsci
+Copyright (C) 2015 einsteinsci, AnonTheMouse, Leviathan143, iLiminate
