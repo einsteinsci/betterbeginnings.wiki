@@ -41,3 +41,6 @@
 
 #### Technical
 * [[Config]]
+
+#### Mod Compatibility
+* [[MineTweaker Support(1.7.10 only)]]
