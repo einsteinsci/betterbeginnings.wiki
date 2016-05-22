@@ -44,4 +44,4 @@
 * [[JSON Recipes]]
 
 #### Mod Compatibility
-* [[MineTweaker Support(1.7.10 only)]]
+* [[MineTweaker Support (1.7.10 only)|MineTweaker Support]]
