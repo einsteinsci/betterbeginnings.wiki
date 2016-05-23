@@ -1,3 +1,6 @@
+**Important Note:**
+Transforms are not supported at this time, anything from [here](http://minetweaker3.powerofbytes.com/wiki/Tutorial:Advanced_Recipes#Output_reuse_and_transformations) may not work.
+
 **Advanced Crafting(mods.betterbeginnings.AdvancedCrafting)**  
 `addRecipe(IItemStack output, IIngredient[][] inputs, IIngredient[] catalysts)`  
 `addHiddenRecipe(IItemStack output, IIngredient[][] inputs, IIngredient[] catalysts)`  
