@@ -15,6 +15,7 @@ JSON loading is supported for these options:
 * [[Advanced Crafting]]: Advanced recipes
 * [[Smelter Boosters|Smelter]]: Items that qualify as boosters for use in a smelter, and their corresponding boost values. The configs for this are in a separate folder than the smelter recipes
 * [[Infusion Repair Items|Infusion Repair]]: The item consumed during infusion repair for each enchantment, and how much per level. Currently does not support Ore Dictionary items.
+* Recipe Removal: The items listed here will have any vanilla crafting or smelting recipes completely removed, depending on which list the item is on. If there is no recipe for the item, the mod won't try to remove anything. This is useful for moving a recipe from the vanilla furnace or crafting table to one of the BetterBeginnings alternatives.
 
 ##Folder Structure
 In the /config/betterbeginnings folder, there are several other folders denoting different areas of customization. In each folder is a `main.json` and `custom.json` file. All the default recipes for BetterBeginnings and vanilla Minecraft will be stored in `main.json`. `custom.json` is intentionally left empty to ease customized recipes.
