@@ -1,7 +1,7 @@
-#JSON Recipe Loading (UPCOMING)
+#JSON Recipe Loading
 BetterBeginnings has its own custom JSON-based recipe loading system, suited for simple customization, much like Minetweaker (but not nearly as advanced). All recipes for BetterBeginnings crafting and smelting are stored in this system, and can be edited in their corresponding `main.json` files. However, regular crafting cannot be changed this way.
 
-JSON loading is only available for 0.9.7 and above, and is thus not available for 1.7.10. Luckily, Minetweaker support is available on that version instead.
+JSON loading is only available for 0.9.7 and above, and is thus not available for 1.7.10. Luckily, Minetweaker support is available on that version instead, and offers much more freedom in customization.
 
 ##Disclaimer
 **JSON recipe loading is in no way intended to replace Minetweaker compatibility!** It is designed for minor, quick edits for users that want to change their recipes without too much hassle. It also allows for customized recipes for Minecraft versions that Minetweaker is not updated to. Nonetheless, until Minetweaker updates to 1.8, JSON loading is the only way to customize BetterBeginnings recipes.
