@@ -4,7 +4,7 @@ BetterBeginnings has its own custom JSON-based recipe loading system, suited for
 JSON loading is only available for 0.9.7 and above, and is thus not available for 1.7.10. Luckily, Minetweaker support is available on that version instead, and offers much more freedom in customization.
 
 ##Disclaimer
-**JSON recipe loading is in no way intended to replace Minetweaker compatibility!** It is designed for minor, quick edits for users that want to change their recipes without too much hassle. It also allows for customized recipes for Minecraft versions that Minetweaker is not updated to. Nonetheless, until Minetweaker updates to 1.8, JSON loading is the only way to customize BetterBeginnings recipes.
+**JSON recipe loading is in no way intended to replace Minetweaker compatibility!** It is designed for minor, quick edits for users that want to change their recipes without too much hassle. It also allows for customized recipes for Minecraft versions that Minetweaker is not updated to.
 
 ##JSON Loading Availability
 JSON loading is supported for these options:
@@ -63,6 +63,4 @@ The item format also allows for ore dictionary entries in recipes. An example it
 
 If the `isOreDictionary` field is set to `true`, the `itemName` field no longer specifies the actual item name, but instead the Ore Dictionary entry. Additionally, the `isWildcard` and `damage` fields become meaningless.
 
-Since the Ore Dictionary item format specifies multiple items in a single item entry, it only works in situations where multiple items make sense. Situations like kiln and smelter outputs do not support Ore Dictionary, and may cause crashes if the recipe attempts to use Ore Dictionary items in the output.
-
-The Brick Oven and Infusion Enchantment Associations also currently do not support Ore Dictionary items, simply because the main mod does not support Ore Dictionary entries there yet. This will be fixed soon, but may require large internal changes.
+Since the Ore Dictionary item format specifies multiple items in a single item entry, it only works in situations where multiple items make sense. Situations like various furnace outputs do not support Ore Dictionary, and may cause crashes if the recipe attempts to use Ore Dictionary items in the output.
