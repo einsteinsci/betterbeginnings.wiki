@@ -20,6 +20,9 @@
 * [[Bone Pickaxe]]
 * [[Flint Hatchet]]
 
+##Other Blocks
+* [[Wicker Basket]]
+
 #### Items
 * [[Bone Shard]]
 * [[Charred Meat]]
@@ -33,6 +36,7 @@
 * [[Rotisserie]]
 * [[Thread]]
 * [[Twine]]
+* [[Wicker Shield]]
 
 #### Magic
 * [[Infusion Repair]]
