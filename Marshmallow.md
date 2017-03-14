@@ -2,6 +2,3 @@ Marshmallows are a food item that are cooked on [[roasting sticks|Roasting Stick
 
 ##Recipe
 ![](http://i.imgur.com/uS08Iir.png)
-
-##Notes
-It is unconfirmed as to whether marshmallows actually generate in the world, as it is very difficult to test. Until marshmallows are confirmed to appear in the chests they are supposed to, this may be a bug.
